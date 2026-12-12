@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a cat(1) clone called aducat written in C <br>🌱 I’m currently learning C programming language and Bash<br>
+🌱 I’m currently learning C programming language and Bash<br>
 
 
 ## 🌐 Socials:
